@@ -1,0 +1,1410 @@
+[2025-10-29 10:12:20] === Receiver starting on port 9000 ===
+[2025-10-29 10:12:20] Receiver bound to port 9000
+[2025-10-29 10:12:32] Received packet type 1 (273 bytes)
+[2025-10-29 10:12:32] Opened output file: received_546KB.txt
+[2025-10-29 10:12:32] Sent FILE_HDR_ACK. Expecting total records: 2133
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 1–16 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 17–32 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 33–48 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 49–64 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 81–96 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 97–112 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 113–128 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 129–144 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 161–176 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 177–192 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 193–208 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 241–256 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 257–272 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 273–288 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 289–304 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 305–320 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 321–336 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 337–352 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 353–368 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 369–384 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 385–400 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 401–416 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 417–432 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 433–448 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 449–464 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 465–480 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 481–496 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 497–512 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 513–528 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 529–544 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 561–576 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 577–592 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 593–608 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 609–624 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 625–640 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 641–656 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 657–672 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 673–688 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 689–704 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 705–720 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 721–736 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 737–752 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 753–768 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 769–784 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 801–816 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 817–832 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 833–848 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 849–864 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 865–880 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 881–896 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 897–912 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 913–928 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 929–944 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 961–976 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 977–992 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (2059 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 993–1000 (8 records)
+[2025-10-29 10:12:32] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:32] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:12:32] Sent REC_MISS with 6 missing ranges.
+[2025-10-29 10:12:32]   Missing range: 65–80
+[2025-10-29 10:12:32]   Missing range: 145–160
+[2025-10-29 10:12:32]   Missing range: 209–240
+[2025-10-29 10:12:32]   Missing range: 545–560
+[2025-10-29 10:12:32]   Missing range: 785–800
+[2025-10-29 10:12:32]   Missing range: 945–960
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 65–80 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 145–160 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 209–224 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 225–240 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 545–560 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 785–800 (16 records)
+[2025-10-29 10:12:32] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:32] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:32] Segment 1: Records 945–960 (16 records)
+[2025-10-29 10:12:32] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:32] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:12:32] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:12:32] Blast 1–1000 complete!
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:12:42] Sent REC_MISS with 1 missing ranges.
+[2025-10-29 10:12:42]   Missing range: 1–1000
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1–16 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 17–32 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 33–48 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 49–64 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 81–96 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 97–112 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 113–128 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 129–144 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 145–160 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 177–192 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 193–208 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 209–224 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 225–240 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 241–256 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 257–272 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 273–288 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 289–304 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 305–320 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 321–336 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 337–352 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 353–368 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 369–384 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 385–400 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 401–416 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 417–432 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 433–448 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 449–464 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 481–496 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 497–512 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 513–528 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 529–544 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 545–560 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 561–576 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 577–592 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 593–608 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 609–624 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 625–640 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 641–656 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 673–688 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 705–720 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 721–736 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 737–752 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 769–784 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 785–800 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 801–816 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 817–832 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 833–848 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 849–864 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 881–896 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 897–912 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 913–928 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 929–944 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 945–960 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 961–976 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 977–992 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (2059 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 993–1000 (8 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:12:42] Sent REC_MISS with 7 missing ranges.
+[2025-10-29 10:12:42]   Missing range: 65–80
+[2025-10-29 10:12:42]   Missing range: 161–176
+[2025-10-29 10:12:42]   Missing range: 465–480
+[2025-10-29 10:12:42]   Missing range: 657–672
+[2025-10-29 10:12:42]   Missing range: 689–704
+[2025-10-29 10:12:42]   Missing range: 753–768
+[2025-10-29 10:12:42]   Missing range: 865–880
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 65–80 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 161–176 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 465–480 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 657–672 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 689–704 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 753–768 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 865–880 (16 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:12:42] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:12:42] Blast 1–1000 complete!
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1001–1016 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1017–1032 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1033–1048 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1049–1064 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1065–1080 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1097–1112 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1113–1128 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1129–1144 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1145–1160 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1161–1176 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1177–1192 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1209–1224 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1225–1240 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1241–1256 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1257–1272 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1273–1288 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1305–1320 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1321–1336 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1337–1352 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1353–1368 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1369–1384 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1385–1400 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1401–1416 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1417–1432 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1433–1448 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1449–1464 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1465–1480 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1481–1496 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1497–1512 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1513–1528 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1529–1544 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1545–1560 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1561–1576 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1577–1592 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1593–1608 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1609–1624 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1625–1640 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1641–1656 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1657–1672 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1673–1688 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1689–1704 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1705–1720 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1721–1736 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1737–1752 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1769–1784 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1785–1800 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1801–1816 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1817–1832 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1833–1848 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1865–1880 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1881–1896 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1897–1912 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1913–1928 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1929–1944 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1961–1976 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1977–1992 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (2059 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1993–2000 (8 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:12:42] Sent REC_MISS with 6 missing ranges.
+[2025-10-29 10:12:42]   Missing range: 1081–1096
+[2025-10-29 10:12:42]   Missing range: 1193–1208
+[2025-10-29 10:12:42]   Missing range: 1289–1304
+[2025-10-29 10:12:42]   Missing range: 1753–1768
+[2025-10-29 10:12:42]   Missing range: 1849–1864
+[2025-10-29 10:12:42]   Missing range: 1945–1960
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1081–1096 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1193–1208 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1753–1768 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1945–1960 (16 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:12:42] Sent REC_MISS with 2 missing ranges.
+[2025-10-29 10:12:42]   Missing range: 1289–1304
+[2025-10-29 10:12:42]   Missing range: 1849–1864
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1289–1304 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 1849–1864 (16 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:12:42] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:12:42] Blast 1001–2000 complete!
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2001–2016 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2017–2032 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2033–2048 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2049–2064 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2065–2080 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2081–2096 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2097–2112 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (4107 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2113–2128 (16 records)
+[2025-10-29 10:12:42] Received packet type 3 (1291 bytes)
+[2025-10-29 10:12:42] PKT_DATA: num_segments = 1
+[2025-10-29 10:12:42] Segment 1: Records 2129–2133 (5 records)
+[2025-10-29 10:12:42] Received packet type 4 (17 bytes)
+[2025-10-29 10:12:42] Received IS_BLAST_OVER for range 2001–2133
+[2025-10-29 10:12:42] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:12:42] Blast 2001–2133 complete!
+[2025-10-29 10:12:42] File transfer complete! Received all 2133 records.
+[2025-10-29 10:12:42] Receiver shutting down.
+[2025-10-29 10:19:51] === Receiver starting on port 9000 ===
+[2025-10-29 10:19:51] Receiver bound to port 9000
+[2025-10-29 10:19:58] Received packet type 1 (273 bytes)
+[2025-10-29 10:19:58] Opened output file: received_546KB.txt
+[2025-10-29 10:19:58] Sent FILE_HDR_ACK. Expecting total records: 2133
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 17–32 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 33–48 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 49–64 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 65–80 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 81–96 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 97–112 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 113–128 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 129–144 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 145–160 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 161–176 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 177–192 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 193–208 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 209–224 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 225–240 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 241–256 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 257–272 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 273–288 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 289–304 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 305–320 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 321–336 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 337–352 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 353–368 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 369–384 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 385–400 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 401–416 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 417–432 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 433–448 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 449–464 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 465–480 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 481–496 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 497–512 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 513–528 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 529–544 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 545–560 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 561–576 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 577–592 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 593–608 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 609–624 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 625–640 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 641–656 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 657–672 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 673–688 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 689–704 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 705–720 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 721–736 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 737–752 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 753–768 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 769–784 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 785–800 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 801–816 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 817–832 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 833–848 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 849–864 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 865–880 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 897–912 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 913–928 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 945–960 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 961–976 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 977–992 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (2059 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 993–1000 (8 records)
+[2025-10-29 10:19:58] Received packet type 4 (17 bytes)
+[2025-10-29 10:19:58] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:19:58] Sent REC_MISS with 3 missing ranges.
+[2025-10-29 10:19:58]   Missing range: 1–16
+[2025-10-29 10:19:58]   Missing range: 881–896
+[2025-10-29 10:19:58]   Missing range: 929–944
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1–16 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 881–896 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 929–944 (16 records)
+[2025-10-29 10:19:58] Received packet type 4 (17 bytes)
+[2025-10-29 10:19:58] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:19:58] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:19:58] Blast 1–1000 complete!
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1001–1016 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1017–1032 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1033–1048 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1049–1064 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1065–1080 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1081–1096 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1097–1112 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1113–1128 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1129–1144 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1145–1160 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1161–1176 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1177–1192 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1193–1208 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1209–1224 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1225–1240 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1241–1256 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1257–1272 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1273–1288 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1289–1304 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1305–1320 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1321–1336 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1337–1352 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1353–1368 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1369–1384 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1385–1400 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1401–1416 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1417–1432 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1433–1448 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1449–1464 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1481–1496 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1497–1512 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1513–1528 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1529–1544 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1545–1560 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1561–1576 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1577–1592 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1593–1608 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1609–1624 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1641–1656 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1657–1672 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1673–1688 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1705–1720 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1721–1736 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1737–1752 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1753–1768 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1769–1784 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1785–1800 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1801–1816 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1817–1832 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1833–1848 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1849–1864 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1865–1880 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1881–1896 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1897–1912 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1913–1928 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1929–1944 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1945–1960 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1961–1976 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1977–1992 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (2059 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1993–2000 (8 records)
+[2025-10-29 10:19:58] Received packet type 4 (17 bytes)
+[2025-10-29 10:19:58] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:19:58] Sent REC_MISS with 3 missing ranges.
+[2025-10-29 10:19:58]   Missing range: 1465–1480
+[2025-10-29 10:19:58]   Missing range: 1625–1640
+[2025-10-29 10:19:58]   Missing range: 1689–1704
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1465–1480 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1625–1640 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 1689–1704 (16 records)
+[2025-10-29 10:19:58] Received packet type 4 (17 bytes)
+[2025-10-29 10:19:58] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:19:58] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:19:58] Blast 1001–2000 complete!
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2001–2016 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2017–2032 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2033–2048 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2049–2064 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2065–2080 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2081–2096 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2097–2112 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (4107 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2113–2128 (16 records)
+[2025-10-29 10:19:58] Received packet type 3 (1291 bytes)
+[2025-10-29 10:19:58] Segment 1: Records 2129–2133 (5 records)
+[2025-10-29 10:20:08] Received packet type 4 (17 bytes)
+[2025-10-29 10:20:08] Received IS_BLAST_OVER for range 2001–2133
+[2025-10-29 10:20:08] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:20:08] Blast 2001–2133 complete!
+[2025-10-29 10:20:08] File transfer complete! Received all 2133 records.
+[2025-10-29 10:20:08] Receiver shutting down.
+[2025-10-29 10:20:58] === Receiver starting on port 9000 ===
+[2025-10-29 10:20:58] Receiver bound to port 9000
+[2025-10-29 10:21:00] Received packet type 1 (273 bytes)
+[2025-10-29 10:21:00] Opened output file: received_546KB.txt
+[2025-10-29 10:21:00] Sent FILE_HDR_ACK. Expecting total records: 2133
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 1–16 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 17–32 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 33–48 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 49–64 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 65–80 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 81–96 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 97–112 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 113–128 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 129–144 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 145–160 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 161–176 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 177–192 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 193–208 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 209–224 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 225–240 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 257–272 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 273–288 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 289–304 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 305–320 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 321–336 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 337–352 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 353–368 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 369–384 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 385–400 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 401–416 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 417–432 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 433–448 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 449–464 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 465–480 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 481–496 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 529–544 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 545–560 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 577–592 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 593–608 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 625–640 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 641–656 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 657–672 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 673–688 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 689–704 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 705–720 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 737–752 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 753–768 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 769–784 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 785–800 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 801–816 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 817–832 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 833–848 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 849–864 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 881–896 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 913–928 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 929–944 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 945–960 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 961–976 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 977–992 (16 records)
+[2025-10-29 10:21:00] Received packet type 3 (2059 bytes)
+[2025-10-29 10:21:00] Segment 1: Records 993–1000 (8 records)
+[2025-10-29 10:21:05] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:05] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:21:05] Sent REC_MISS with 7 missing ranges.
+[2025-10-29 10:21:05]   Missing range: 241–256
+[2025-10-29 10:21:05]   Missing range: 497–528
+[2025-10-29 10:21:05]   Missing range: 561–576
+[2025-10-29 10:21:05]   Missing range: 609–624
+[2025-10-29 10:21:05]   Missing range: 721–736
+[2025-10-29 10:21:05]   Missing range: 865–880
+[2025-10-29 10:21:05]   Missing range: 897–912
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 241–256 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 497–512 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 513–528 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 561–576 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 609–624 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 721–736 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 865–880 (16 records)
+[2025-10-29 10:21:05] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:05] Segment 1: Records 897–912 (16 records)
+[2025-10-29 10:21:05] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:05] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:21:05] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:21:05] Blast 1–1000 complete!
+[2025-10-29 10:21:10] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:10] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:21:10] Sent REC_MISS with 1 missing ranges.
+[2025-10-29 10:21:10]   Missing range: 1–1000
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 1–16 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 17–32 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 33–48 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 49–64 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 65–80 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 81–96 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 97–112 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 113–128 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 129–144 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 145–160 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 161–176 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 177–192 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 193–208 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 209–224 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 225–240 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 241–256 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 257–272 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 273–288 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 305–320 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 321–336 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 337–352 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 353–368 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 369–384 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 385–400 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 401–416 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 417–432 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 433–448 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 449–464 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 465–480 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 497–512 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 513–528 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 529–544 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 545–560 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 561–576 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 577–592 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 593–608 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 609–624 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 625–640 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 641–656 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 657–672 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 673–688 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 689–704 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 705–720 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 721–736 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 737–752 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 753–768 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 769–784 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 785–800 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 801–816 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 817–832 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 833–848 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 849–864 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 865–880 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 881–896 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 897–912 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 913–928 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 929–944 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 945–960 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 961–976 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 977–992 (16 records)
+[2025-10-29 10:21:10] Received packet type 3 (2059 bytes)
+[2025-10-29 10:21:10] Segment 1: Records 993–1000 (8 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:21:15] Sent REC_MISS with 2 missing ranges.
+[2025-10-29 10:21:15]   Missing range: 289–304
+[2025-10-29 10:21:15]   Missing range: 481–496
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 289–304 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 481–496 (16 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 1–1000
+[2025-10-29 10:21:15] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:21:15] Blast 1–1000 complete!
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1001–1016 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1017–1032 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1033–1048 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1049–1064 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1065–1080 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1113–1128 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1129–1144 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1145–1160 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1161–1176 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1177–1192 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1193–1208 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1209–1224 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1225–1240 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1257–1272 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1273–1288 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1289–1304 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1305–1320 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1353–1368 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1369–1384 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1385–1400 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1401–1416 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1417–1432 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1433–1448 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1449–1464 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1481–1496 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1497–1512 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1513–1528 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1545–1560 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1561–1576 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1577–1592 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1593–1608 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1625–1640 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1657–1672 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1673–1688 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1689–1704 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1721–1736 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1737–1752 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1753–1768 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1769–1784 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1785–1800 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1801–1816 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1833–1848 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1849–1864 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1865–1880 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1881–1896 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1897–1912 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1929–1944 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1945–1960 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1961–1976 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1977–1992 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (2059 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1993–2000 (8 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:21:15] Sent REC_MISS with 10 missing ranges.
+[2025-10-29 10:21:15]   Missing range: 1081–1112
+[2025-10-29 10:21:15]   Missing range: 1241–1256
+[2025-10-29 10:21:15]   Missing range: 1321–1352
+[2025-10-29 10:21:15]   Missing range: 1465–1480
+[2025-10-29 10:21:15]   Missing range: 1529–1544
+[2025-10-29 10:21:15]   Missing range: 1609–1624
+[2025-10-29 10:21:15]   Missing range: 1641–1656
+[2025-10-29 10:21:15]   Missing range: 1705–1720
+[2025-10-29 10:21:15]   Missing range: 1817–1832
+[2025-10-29 10:21:15]   Missing range: 1913–1928
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1081–1096 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1097–1112 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1241–1256 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1321–1336 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1337–1352 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1465–1480 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1529–1544 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1641–1656 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1705–1720 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1817–1832 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1913–1928 (16 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:21:15] Sent REC_MISS with 1 missing ranges.
+[2025-10-29 10:21:15]   Missing range: 1609–1624
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 1609–1624 (16 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 1001–2000
+[2025-10-29 10:21:15] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:21:15] Blast 1001–2000 complete!
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2001–2016 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2017–2032 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2033–2048 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2049–2064 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2065–2080 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2081–2096 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2097–2112 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (4107 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2113–2128 (16 records)
+[2025-10-29 10:21:15] Received packet type 3 (1291 bytes)
+[2025-10-29 10:21:15] Segment 1: Records 2129–2133 (5 records)
+[2025-10-29 10:21:15] Received packet type 4 (17 bytes)
+[2025-10-29 10:21:15] Received IS_BLAST_OVER for range 2001–2133
+[2025-10-29 10:21:15] Sent REC_MISS with 0 missing ranges.
+[2025-10-29 10:21:15] Blast 2001–2133 complete!
+[2025-10-29 10:21:15] File transfer complete! Received all 2133 records.
+[2025-10-29 10:21:15] Receiver shutting down.
